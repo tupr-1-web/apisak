@@ -1,0 +1,246 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>เกี่ยวกับผม | Portfolio อภิศักดิ์ เทียนสุวรรณ</title>
+<meta name="description" content="Student Portfolio สำหรับยื่นสมัครเข้ามหาวิทยาลัยรอบ Portfolio (TCAS)">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Prompt:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+<script src="https://cdn.tailwindcss.com"></script>
+<script>
+  // ===== โทนสี: น้ำเงินกรมท่า-ขาว (แก้ได้ที่นี่ที่เดียวในแต่ละหน้า) =====
+  tailwind.config = {
+    theme: { extend: {
+      colors: {
+        navy: {50:'#eef3fb',100:'#d9e3f5',200:'#b3c7eb',500:'#2f5aa8',600:'#244a8f',700:'#1b3b75',800:'#142c5a',900:'#0e2144'},
+        gold: '#c9a24b'
+      },
+      fontFamily: { sans: ['Prompt', 'sans-serif'] }
+    } }
+  };
+</script>
+<script>
+  // ถ้ารูปจาก Unsplash โหลดไม่ได้ จะแสดงภาพสำรองแทน (ไม่มีรูปแตก)
+  var FALLBACK = 'data:image/svg+xml;utf8,' + encodeURIComponent('<svg xmlns="http://www.w3.org/2000/svg" width="800" height="600"><rect width="100%" height="100%" fill="#d9e3f5"/><text x="50%" y="50%" fill="#1b3b75" font-size="32" text-anchor="middle" font-family="sans-serif">Image</text></svg>');
+  document.addEventListener('error', function (e) {
+    var t = e.target;
+    if (t.tagName === 'IMG' && !t.dataset.fb) { t.dataset.fb = 1; t.src = FALLBACK; }
+  }, true);
+</script>
+</head>
+<body class="font-sans text-slate-700 bg-white antialiased">
+<!-- ===== Navbar (เหมือนกันทุกหน้า) ===== -->
+<header class="sticky top-0 z-40 bg-white/90 backdrop-blur border-b border-navy-100">
+  <nav class="max-w-6xl mx-auto px-4 h-16 flex items-center justify-between">
+    <a href="index.html" class="flex items-center gap-2 font-semibold text-navy-800">
+      <span class="w-9 h-9 rounded-full bg-navy-800 text-gold grid place-items-center">อ</span>
+      <span>Apisak&rsquo;s Portfolio</span>
+    </a>
+    <ul class="hidden md:flex items-center gap-1">
+<li><a href="index.html" class="block px-4 py-2 rounded-lg text-sm font-medium transition text-navy-700 hover:bg-navy-50">หน้าแรก</a></li>
+<li><a href="about.html" aria-current="page" class="block px-4 py-2 rounded-lg text-sm font-medium transition bg-navy-800 text-white">เกี่ยวกับผม</a></li>
+<li><a href="projects.html" class="block px-4 py-2 rounded-lg text-sm font-medium transition text-navy-700 hover:bg-navy-50">ผลงาน</a></li>
+<li><a href="activities.html" class="block px-4 py-2 rounded-lg text-sm font-medium transition text-navy-700 hover:bg-navy-50">กิจกรรม & เกียรติบัตร</a></li>
+<li><a href="contact.html" class="block px-4 py-2 rounded-lg text-sm font-medium transition text-navy-700 hover:bg-navy-50">ติดต่อ</a></li>
+    </ul>
+    <button id="menuBtn" class="md:hidden w-10 h-10 rounded-lg border border-navy-100 text-navy-800 text-xl" aria-label="เปิดเมนู">&#9776;</button>
+  </nav>
+  <ul id="mobileMenu" class="hidden md:hidden px-4 pb-3 space-y-1 border-t border-navy-100 bg-white">
+<li><a href="index.html" class="block px-4 py-2 rounded-lg text-sm font-medium transition text-navy-700 hover:bg-navy-50">หน้าแรก</a></li>
+<li><a href="about.html" aria-current="page" class="block px-4 py-2 rounded-lg text-sm font-medium transition bg-navy-800 text-white">เกี่ยวกับผม</a></li>
+<li><a href="projects.html" class="block px-4 py-2 rounded-lg text-sm font-medium transition text-navy-700 hover:bg-navy-50">ผลงาน</a></li>
+<li><a href="activities.html" class="block px-4 py-2 rounded-lg text-sm font-medium transition text-navy-700 hover:bg-navy-50">กิจกรรม & เกียรติบัตร</a></li>
+<li><a href="contact.html" class="block px-4 py-2 rounded-lg text-sm font-medium transition text-navy-700 hover:bg-navy-50">ติดต่อ</a></li>
+  </ul>
+</header>
+
+<main class="max-w-6xl mx-auto px-4 pt-12">
+<div>
+  <p class="text-gold font-medium">ABOUT ME</p>
+  <h1 class="text-3xl md:text-4xl font-bold text-navy-900">เกี่ยวกับผม</h1>
+</div>
+
+<section class="mt-8">
+<!-- เปลี่ยนเป็นรูปบรรยากาศการเรียน/รูปถ่ายของคุณ: images/about-study.jpg -->
+<img src="https://images.unsplash.com/photo-1522202176988-66273c2fd55f?auto=format&fit=crop&w=1000&q=80" alt="บรรยากาศการเรียนและทำงานกลุ่ม" class="w-full aspect-video object-cover rounded-2xl shadow-lg" loading="lazy" >
+</section>
+
+<section class="mt-12 grid md:grid-cols-3 gap-8 items-start">
+  <div class="md:col-span-1 max-w-xs">
+<!-- เปลี่ยนเป็นรูปถ่ายของคุณ (สัดส่วนจัตุรัส): images/about-portrait.jpg -->
+<img src="images/about-portrait.jpg" alt="รูปถ่ายนักเรียน" class="w-full aspect-square object-cover rounded-2xl shadow-lg" loading="lazy"  style="object-position:center 20%">
+  </div>
+  <div class="md:col-span-2">
+    <h2 class="text-2xl font-semibold text-navy-900">ประวัติส่วนตัว</h2>
+    <dl class="mt-4 grid sm:grid-cols-2 gap-x-6 gap-y-3 text-sm">
+      <div><dt class="text-slate-500">ชื่อ-นามสกุล</dt><dd class="font-medium">นายอภิศักดิ์ เทียนสุวรรณ</dd></div>
+      <div><dt class="text-slate-500">ชื่อเล่น</dt><dd class="font-medium">[ใส่ชื่อเล่นของคุณ]</dd></div>
+      <div><dt class="text-slate-500">วันเกิด</dt><dd class="font-medium">12 มีนาคม 2551</dd></div>
+      <div><dt class="text-slate-500">ที่อยู่</dt><dd class="font-medium">กรุงเทพมหานคร</dd></div>
+      <div><dt class="text-slate-500">โรงเรียน</dt><dd class="font-medium">โรงเรียนตัวอย่างวิทยา</dd></div>
+      <div><dt class="text-slate-500">แผนการเรียน</dt><dd class="font-medium">วิทยาศาสตร์-คณิตศาสตร์</dd></div>
+      <div><dt class="text-slate-500">GPAX (ถึง ม.5 เทอม 2)</dt><dd class="font-medium text-navy-700">3.85</dd></div>
+      <div><dt class="text-slate-500">เป้าหมาย</dt><dd class="font-medium">วิศวกรรมศาสตร์ สาขาวิศวกรรมคอมพิวเตอร์</dd></div>
+    </dl>
+
+    <h3 class="mt-8 text-lg font-semibold text-navy-900">ประวัติการศึกษา</h3>
+    <ol class="mt-3 border-l-2 border-navy-200 pl-5 space-y-4 text-sm">
+      <li><p class="font-medium">2564 &ndash; ปัจจุบัน &middot; มัธยมศึกษาตอนปลาย</p><p class="text-slate-500">โรงเรียนตัวอย่างวิทยา แผนวิทย์-คณิต</p></li>
+      <li><p class="font-medium">2561 &ndash; 2563 &middot; มัธยมศึกษาตอนต้น</p><p class="text-slate-500">โรงเรียนตัวอย่างวิทยา GPA 3.92</p></li>
+    </ol>
+  </div>
+</section>
+
+<section class="mt-14 bg-navy-50 rounded-3xl p-8 md:p-10">
+  <h2 class="text-2xl font-semibold text-navy-900">Statement of Purpose</h2>
+  <div class="mt-4 space-y-4 leading-relaxed">
+    <p>ผมเริ่มสนใจวิศวกรรมคอมพิวเตอร์จากการเห็นปัญหาฝุ่น PM2.5 ที่กระทบเพื่อนในห้องเรียน จึงลงมือสร้างอุปกรณ์ตรวจวัดคุณภาพอากาศด้วยตัวเอง
+      ประสบการณ์นั้นทำให้ผมเรียนรู้ว่าเทคโนโลยีไม่ได้มีไว้เพียงเพื่อความสะดวก แต่ช่วยแก้ปัญหาของคนรอบตัวได้จริง</p>
+    <p>ตลอดการเรียนระดับมัธยมปลาย ผมพัฒนาทักษะการเขียนโปรแกรม การทำงานเป็นทีม และการสื่อสาร ผ่านโครงงาน ค่ายวิชาการ และโครงการจิตอาสา
+      ผมเชื่อว่าหลักสูตรวิศวกรรมคอมพิวเตอร์จะช่วยต่อยอดความรู้ให้ผมสร้างนวัตกรรมเพื่อสังคมได้อย่างเป็นระบบ</p>
+    <p class="text-sm text-slate-500">* (ตัวอย่างข้อความ &mdash; กรุณาแก้ไขให้เป็นเรื่องราวของคุณเอง)</p>
+  </div>
+</section>
+
+<section class="mt-14">
+  <h2 class="text-2xl font-semibold text-navy-900">ทักษะความสามารถ</h2>
+  <div class="mt-6 grid sm:grid-cols-2 lg:grid-cols-3 gap-5">
+    <div class="bg-white border border-navy-100 rounded-2xl p-5 shadow-sm">
+      <div class="flex items-center gap-3">
+        <span class="w-12 h-12 rounded-xl bg-navy-50 grid place-items-center text-2xl">💻</span>
+        <div><p class="font-semibold text-navy-900">การเขียนโปรแกรม</p><p class="text-xs text-slate-500">Python, JavaScript, C++</p></div>
+      </div>
+      <div class="mt-4 h-2 rounded-full bg-navy-50"><div class="h-2 rounded-full bg-navy-700" style="width:85%"></div></div>
+    </div>
+    <div class="bg-white border border-navy-100 rounded-2xl p-5 shadow-sm">
+      <div class="flex items-center gap-3">
+        <span class="w-12 h-12 rounded-xl bg-navy-50 grid place-items-center text-2xl">📊</span>
+        <div><p class="font-semibold text-navy-900">การวิเคราะห์ข้อมูล</p><p class="text-xs text-slate-500">Excel, Google Sheets, สถิติเบื้องต้น</p></div>
+      </div>
+      <div class="mt-4 h-2 rounded-full bg-navy-50"><div class="h-2 rounded-full bg-navy-700" style="width:75%"></div></div>
+    </div>
+    <div class="bg-white border border-navy-100 rounded-2xl p-5 shadow-sm">
+      <div class="flex items-center gap-3">
+        <span class="w-12 h-12 rounded-xl bg-navy-50 grid place-items-center text-2xl">🌐</span>
+        <div><p class="font-semibold text-navy-900">ภาษาอังกฤษ</p><p class="text-xs text-slate-500">IELTS 6.5 (ตัวอย่าง)</p></div>
+      </div>
+      <div class="mt-4 h-2 rounded-full bg-navy-50"><div class="h-2 rounded-full bg-navy-700" style="width:80%"></div></div>
+    </div>
+    <div class="bg-white border border-navy-100 rounded-2xl p-5 shadow-sm">
+      <div class="flex items-center gap-3">
+        <span class="w-12 h-12 rounded-xl bg-navy-50 grid place-items-center text-2xl">🎤</span>
+        <div><p class="font-semibold text-navy-900">การนำเสนอ</p><p class="text-xs text-slate-500">พูดต่อหน้าชุมชน/เวทีประกวด</p></div>
+      </div>
+      <div class="mt-4 h-2 rounded-full bg-navy-50"><div class="h-2 rounded-full bg-navy-700" style="width:80%"></div></div>
+    </div>
+    <div class="bg-white border border-navy-100 rounded-2xl p-5 shadow-sm">
+      <div class="flex items-center gap-3">
+        <span class="w-12 h-12 rounded-xl bg-navy-50 grid place-items-center text-2xl">🤝</span>
+        <div><p class="font-semibold text-navy-900">การทำงานเป็นทีม</p><p class="text-xs text-slate-500">หัวหน้าทีมโครงงาน และจิตอาสา</p></div>
+      </div>
+      <div class="mt-4 h-2 rounded-full bg-navy-50"><div class="h-2 rounded-full bg-navy-700" style="width:90%"></div></div>
+    </div>
+    <div class="bg-white border border-navy-100 rounded-2xl p-5 shadow-sm">
+      <div class="flex items-center gap-3">
+        <span class="w-12 h-12 rounded-xl bg-navy-50 grid place-items-center text-2xl">🎨</span>
+        <div><p class="font-semibold text-navy-900">ออกแบบกราฟิก</p><p class="text-xs text-slate-500">Figma, Canva</p></div>
+      </div>
+      <div class="mt-4 h-2 rounded-full bg-navy-50"><div class="h-2 rounded-full bg-navy-700" style="width:70%"></div></div>
+    </div>
+  </div>
+</section>
+</main>
+
+<!-- ===== Footer (เหมือนกันทุกหน้า) ===== -->
+<footer class="bg-navy-900 text-navy-200 mt-20">
+  <div class="max-w-6xl mx-auto px-4 py-10 grid gap-8 md:grid-cols-3">
+    <div>
+      <p class="text-white font-semibold text-lg">อภิศักดิ์ เทียนสุวรรณ</p>
+      <p class="text-sm mt-2">นักเรียนชั้นมัธยมศึกษาปีที่ 6 โรงเรียนตัวอย่างวิทยา<br>เป้าหมาย: คณะวิศวกรรมศาสตร์ สาขาวิศวกรรมคอมพิวเตอร์</p>
+    </div>
+    <div>
+      <p class="text-white font-semibold">เมนู</p>
+      <ul class="text-sm mt-2 space-y-1">
+        <li><a class="hover:text-gold" href="index.html">หน้าแรก</a></li>
+        <li><a class="hover:text-gold" href="about.html">เกี่ยวกับผม</a></li>
+        <li><a class="hover:text-gold" href="projects.html">ผลงาน</a></li>
+        <li><a class="hover:text-gold" href="activities.html">กิจกรรม &amp; เกียรติบัตร</a></li>
+        <li><a class="hover:text-gold" href="contact.html">ติดต่อ</a></li>
+      </ul>
+    </div>
+    <div>
+      <p class="text-white font-semibold">ติดต่อ</p>
+      <ul class="text-sm mt-2 space-y-1">
+        <li>apisak.sample@email.com</li>
+        <li>081-234-5678</li>
+        <li>IG: @apisak.sample</li>
+      </ul>
+    </div>
+  </div>
+  <div class="border-t border-navy-800 text-center text-xs py-4">&copy; 2569 Apisak Thiensuwan &middot; Portfolio สำหรับ TCAS รอบ Portfolio</div>
+</footer>
+
+<!-- ===== Lightbox (ใช้ร่วมกันทุกหน้า) ===== -->
+<div id="lightbox" class="hidden fixed inset-0 z-50 bg-black/90 items-center justify-center p-4" role="dialog" aria-modal="true">
+  <button id="lbClose" class="absolute top-4 right-4 w-10 h-10 rounded-full bg-white/10 text-white text-xl hover:bg-white/20" aria-label="ปิด">&times;</button>
+  <button id="lbPrev" class="absolute left-3 md:left-6 w-10 h-10 rounded-full bg-white/10 text-white text-2xl hover:bg-white/20" aria-label="ก่อนหน้า">&lsaquo;</button>
+  <figure class="max-w-5xl w-full text-center">
+    <img id="lbImg" src="" alt="" class="max-h-[80vh] max-w-full mx-auto object-contain rounded-lg">
+    <figcaption id="lbCap" class="text-white/80 text-sm mt-3"></figcaption>
+  </figure>
+  <button id="lbNext" class="absolute right-3 md:right-6 w-10 h-10 rounded-full bg-white/10 text-white text-2xl hover:bg-white/20" aria-label="ถัดไป">&rsaquo;</button>
+</div>
+
+<script>
+  // ----- เมนูมือถือ -----
+  document.getElementById('menuBtn').addEventListener('click', function () {
+    document.getElementById('mobileMenu').classList.toggle('hidden');
+  });
+
+  // ----- Lightbox: คลิกรูปที่มี data-lightbox เพื่อขยาย -----
+  (function () {
+    var box = document.getElementById('lightbox');
+    var im = document.getElementById('lbImg');
+    var cap = document.getElementById('lbCap');
+    var list = [], idx = 0;
+    function big(src) { return src.replace(/w=\d+/, 'w=1600'); }
+    function show() {
+      var el = list[idx];
+      im.src = big(el.currentSrc || el.src);
+      im.alt = el.alt;
+      cap.textContent = el.alt;
+    }
+    function open(el) {
+      var g = el.dataset.group || 'default';
+      list = Array.prototype.slice.call(document.querySelectorAll('[data-lightbox][data-group="' + g + '"]'));
+      if (!list.length) list = [el];
+      idx = list.indexOf(el);
+      show();
+      box.classList.remove('hidden'); box.classList.add('flex');
+      document.body.style.overflow = 'hidden';
+    }
+    function close() {
+      box.classList.add('hidden'); box.classList.remove('flex');
+      document.body.style.overflow = '';
+    }
+    function step(d) { idx = (idx + d + list.length) % list.length; show(); }
+    document.querySelectorAll('[data-lightbox]').forEach(function (el) {
+      el.style.cursor = 'zoom-in';
+      el.addEventListener('click', function () { open(el); });
+    });
+    document.getElementById('lbClose').addEventListener('click', close);
+    document.getElementById('lbPrev').addEventListener('click', function (e) { e.stopPropagation(); step(-1); });
+    document.getElementById('lbNext').addEventListener('click', function (e) { e.stopPropagation(); step(1); });
+    box.addEventListener('click', function (e) { if (e.target === box) close(); });
+    document.addEventListener('keydown', function (e) {
+      if (box.classList.contains('hidden')) return;
+      if (e.key === 'Escape') close();
+      if (e.key === 'ArrowLeft') step(-1);
+      if (e.key === 'ArrowRight') step(1);
+    });
+  })();
+</script>
+</body>
+</html>
